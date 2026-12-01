@@ -483,13 +483,13 @@
     },
     {
       "date": "2026-11-30",
-      "totalMarketCapUsd": 2105601058971.5735,
-      "totalVolume24hUsd": 78088166973.29234,
-      "btcDominancePct": 57.70809658386049,
-      "btcUsd": 60484,
-      "ethUsd": 1703.87,
-      "stablecoinsUsd": 281540761368.0398,
-      "defiTvlUsd": 67097277786,
+      "totalMarketCapUsd": 2095852637267.8948,
+      "totalVolume24hUsd": 74715417840.74254,
+      "btcDominancePct": 57.75328614376972,
+      "btcUsd": 60225,
+      "ethUsd": 1675.75,
+      "stablecoinsUsd": 281548440999.5099,
+      "defiTvlUsd": 67824227236,
       "fearGreed": 12,
       "usdMnt": 3586.943094
     }
