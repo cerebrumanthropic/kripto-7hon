@@ -3,6 +3,1004 @@
   "week": "2026-W49",
   "items": [
     {
+      "id": "df1a20f1261c",
+      "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
+      "url": "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-01T03:30:46.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "adeefccf1985",
+      "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
+      "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-12-01T02:50:00.000Z",
+      "tags": [
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "78cebd94459e",
+      "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan",
+      "url": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-12-01T02:30:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "7e31d636dd9c",
+      "title": "Anthropic’s Claude beat expert-written code on 86 of 100 scientific research problems",
+      "url": "https://cryptoslate.com/anthropics-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-01T02:10:07.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "0d1f93b9b902",
+      "title": "Russia Bars ‘Unfriendly’ Foreigners From Buying Bitcoin and Crypto for Six Months",
+      "url": "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-12-01T02:06:47.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "10388ac73493",
+      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
+      "url": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-12-01T02:01:14.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "628d5f4c0a21",
+      "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
+      "url": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-01T00:50:42.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e37de0639580",
+      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-01T00:37:27.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "c207b5aa4bfe",
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T23:54:05.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a52772108cbb",
+      "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+      "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T23:50:40.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "1e5e51868fd7",
+      "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
+      "url": "https://cryptoslate.com/chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T23:40:40.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "c49adc8bd869",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T23:29:27.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "2c1e0d72d190",
+      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T23:26:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4f8eabd04c2e",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T23:14:31.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b431ea497743",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T22:54:35.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6db7bc23fab3",
+      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+      "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T22:46:03.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6c080e3f05ca",
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T22:42:35.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "9e50e626509b",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T22:37:43.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "75c1e8cba553",
+      "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+      "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T22:19:34.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "68c6f8181a9f",
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T22:16:24.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "164014b0aa35",
+      "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
+      "url": "https://cryptoslate.com/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T22:10:01.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "20417f628921",
+      "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+      "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T22:02:28.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "650b5bcfc98f",
+      "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
+      "url": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-11-30T21:30:24.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "0501c120ab51",
+      "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T21:26:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e61404b6ba5d",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T21:08:37.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f7e6ce409aa7",
+      "title": "AI adoption in US health care is lagging where it could ease the administrative burden",
+      "url": "https://cryptoslate.com/ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T20:50:16.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "539f08d68fd9",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T20:38:01.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "952c2560c611",
+      "title": "Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier",
+      "url": "https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-11-30T20:30:36.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a9fab5b6637c",
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T20:26:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "940c7aaf6e2d",
+      "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+      "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T19:36:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "5bc8482ec4f8",
+      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T19:30:11.000Z",
+      "tags": [
+        "mining"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "ef6156d5c5d3",
+      "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+      "url": "https://cryptoslate.com/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-critical-test",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T19:30:04.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "eef1d7395e32",
+      "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T19:26:45.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "3997401d2c01",
+      "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-11-30T19:15:26.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e0c22ea3a6aa",
+      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+      "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T19:09:31.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f7dd2298f783",
+      "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+      "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T18:48:50.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "ba7d3667a323",
+      "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
+      "url": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-11-30T18:33:13.000Z",
+      "tags": [
+        "macro"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f36b0c7ab70e",
+      "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
+      "url": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T18:30:04.000Z",
+      "tags": [
+        "regulation",
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "1532c4cb6069",
+      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+      "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T18:03:17.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "433c39d1da5c",
+      "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+      "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T17:46:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "2e6f715b2b27",
+      "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
+      "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-11-30T17:45:00.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6f8d1b68fa58",
+      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+      "url": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T17:30:19.000Z",
+      "tags": [
+        "stablecoin",
+        "mining"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "85666e7ee605",
+      "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T17:12:32.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "09aade0949b8",
+      "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
+      "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T17:11:58.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "938f16be009d",
+      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+      "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T17:02:15.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b6f86ace8ea6",
+      "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-11-30T16:55:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "9d957103bc4a",
+      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+      "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T16:50:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "c72acac659c4",
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T16:47:12.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "5ba38de58f03",
+      "title": "Anthropic’s impending cryptanalysis discovery threatens Bitcoin’s quantum-proof future – reports",
+      "url": "https://cryptoslate.com/bitcoins-quantum-proof-future-could-be-challenged-within-hours-by-a-new-anthropic-discovery",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-11-30T16:40:21.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "3fd47d47470a",
+      "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+      "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T16:36:27.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4dcec03cd14d",
+      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+      "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T16:30:24.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6d2a3ff62cc8",
+      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
+      "url": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T16:07:17.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "cf3d72bdc476",
+      "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T15:53:47.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6ef728f80e16",
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T15:50:02.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "7cc7ab96ed30",
+      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T15:25:16.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4f5298cb40cd",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T15:08:11.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "c57a40a7ca59",
+      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+      "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T14:47:51.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "5c2152b0c703",
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T14:18:05.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "c2da50dfa147",
+      "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+      "url": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T13:56:04.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "be6fca2fe276",
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T13:37:59.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4ea421720171",
+      "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+      "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T13:21:58.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "8f7497cdef2c",
+      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T13:11:34.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "d201d0e00535",
+      "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T13:09:38.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "303afc2c08ba",
+      "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+      "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T13:07:10.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b1c251037c1f",
+      "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
+      "url": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T13:05:45.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "36c2edc4d8fa",
+      "title": "DeFi Basics",
+      "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T12:48:17.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b0f219b7c884",
+      "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+      "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T12:42:26.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "ba88558c10c3",
+      "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+      "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T12:37:47.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e9295fae8e41",
+      "title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
+      "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T12:10:44.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6e07fb20fc31",
+      "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
+      "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T12:02:54.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "1134560857db",
+      "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
+      "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T11:34:13.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "8858b120a94f",
+      "title": "Bitcoin on course to close worst month since June 2022",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T11:30:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e7dfcb780c51",
+      "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+      "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T11:16:39.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "28a67bcff7b2",
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-11-30T10:29:56.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e916bccdcffb",
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T10:19:57.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "559f6e86deab",
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T09:59:46.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "c01d2bcaeef9",
+      "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+      "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T09:56:39.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "35a7da76e6cc",
+      "title": "LayerZero developing hash-based prover to add second post-quantum path",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-11-30T09:28:48.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f85f5d0cf480",
+      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T09:09:56.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "8b45bf427a8f",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T05:13:26.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f4eb92731501",
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T04:44:54.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a8d21a0fcc2b",
+      "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-11-30T04:15:23.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "ca225256851b",
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-11-30T03:00:46.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
       "id": "31fa7b613ed2",
       "title": "Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock",
       "url": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock",
