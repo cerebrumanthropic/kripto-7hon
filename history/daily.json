@@ -504,6 +504,18 @@
       "defiTvlUsd": 67270159446,
       "fearGreed": 12,
       "usdMnt": 3590.544573
+    },
+    {
+      "date": "2026-12-02",
+      "totalMarketCapUsd": 1893498968907.5854,
+      "totalVolume24hUsd": 189775579833.9715,
+      "btcDominancePct": 55.16830414767217,
+      "btcUsd": 51670,
+      "ethUsd": 1573.12,
+      "stablecoinsUsd": 282008169333.46,
+      "defiTvlUsd": 63163156685,
+      "fearGreed": 13,
+      "usdMnt": 3591.470104
     }
   ]
 }
