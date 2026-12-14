@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "week": "2026-W50",
+  "periodStart": "2026-12-07",
+  "periodEnd": "2026-12-13",
+  "cutoffUtc": "2026-12-13T23:59:59Z",
+  "fetchedAt": "2026-12-14T11:03:56.676Z",
+  "global": {
+    "totalMarketCapUsd": 1715095034536.8774,
+    "totalMarketCapUsd7dAgo": 1763877977986,
+    "change7dPct": -2.77,
+    "change7dMethod": "history",
+    "btcDominancePct": 54.88,
+    "btcDominancePct7dAgo": 54.37,
+    "ethDominancePct": 10.35,
+    "totalVolume24hUsd": 44047282921.71893
+  },
+  "majors": [
+    {
+      "symbol": "BTC",
+      "priceUsd": 46839,
+      "priceMnt": 168078273,
+      "change7dPct": -2.58,
+      "change30dPct": -26.96,
+      "chart30d": [
+        {
+          "date": "2026-11-15",
+          "priceUsd": 64120.24
+        },
+        {
+          "date": "2026-11-16",
+          "priceUsd": 65305.28
+        },
+        {
+          "date": "2026-11-17",
+          "priceUsd": 64840.87
+        },
+        {
+          "date": "2026-11-18",
+          "priceUsd": 64889.41
+        },
+        {
+          "date": "2026-11-19",
+          "priceUsd": 62996.68
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 61921.36
+        },
+        {
+          "date": "2026-11-21",
+          "priceUsd": 58817.93
+        },
+        {
+          "date": "2026-11-22",
+          "priceUsd": 60121.3
+        },
+        {
+          "date": "2026-11-23",
+          "priceUsd": 61172.02
+        },
+        {
+          "date": "2026-11-24",
+          "priceUsd": 61227.55
+        },
+        {
+          "date": "2026-11-25",
+          "priceUsd": 59758.92
+        },
+        {
+          "date": "2026-11-26",
+          "priceUsd": 60374.15
+        },
+        {
+          "date": "2026-11-27",
+          "priceUsd": 60510.4
+        },
+        {
+          "date": "2026-11-28",
+          "priceUsd": 59871.67
+        },
+        {
+          "date": "2026-11-29",
+          "priceUsd": 59331.45
+        },
+        {
+          "date": "2026-11-30",
+          "priceUsd": 59962.54
+        },
+        {
+          "date": "2026-12-01",
+          "priceUsd": 59551.73
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 59632.82
+        },
+        {
+          "date": "2026-12-03",
+          "priceUsd": 58890.49
+        },
+        {
+          "date": "2026-12-04",
+          "priceUsd": 52885.58
+        },
+        {
+          "date": "2026-12-05",
+          "priceUsd": 45365.09
+        },
+        {
+          "date": "2026-12-06",
+          "priceUsd": 43042.39
+        },
+        {
+          "date": "2026-12-07",
+          "priceUsd": 46403.46
+        },
+        {
+          "date": "2026-12-08",
+          "priceUsd": 47418.04
+        },
+        {
+          "date": "2026-12-09",
+          "priceUsd": 47300.28
+        },
+        {
+          "date": "2026-12-10",
+          "priceUsd": 50425.16
+        },
+        {
+          "date": "2026-12-11",
+          "priceUsd": 46899.54
+        },
+        {
+          "date": "2026-12-12",
+          "priceUsd": 46947.14
+        },
+        {
+          "date": "2026-12-13",
+          "priceUsd": 47613.85
+        },
+        {
+          "date": "2026-12-14",
+          "priceUsd": 46835.99
+        }
+      ]
+    },
+    {
+      "symbol": "ETH",
+      "priceUsd": 1454.42,
+      "priceMnt": 5219078,
+      "change7dPct": -3.25,
+      "change30dPct": -17.79,
+      "chart30d": [
+        {
+          "date": "2026-11-15",
+          "priceUsd": 1768.45
+        },
+        {
+          "date": "2026-11-16",
+          "priceUsd": 1834.53
+        },
+        {
+          "date": "2026-11-17",
+          "priceUsd": 1819.45
+        },
+        {
+          "date": "2026-11-18",
+          "priceUsd": 1822.96
+        },
+        {
+          "date": "2026-11-19",
+          "priceUsd": 1775.1
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1755.59
+        },
+        {
+          "date": "2026-11-21",
+          "priceUsd": 1619.51
+        },
+        {
+          "date": "2026-11-22",
+          "priceUsd": 1682.85
+        },
+        {
+          "date": "2026-11-23",
+          "priceUsd": 1721.62
+        },
+        {
+          "date": "2026-11-24",
+          "priceUsd": 1709.32
+        },
+        {
+          "date": "2026-11-25",
+          "priceUsd": 1677.95
+        },
+        {
+          "date": "2026-11-26",
+          "priceUsd": 1690.52
+        },
+        {
+          "date": "2026-11-27",
+          "priceUsd": 1687.92
+        },
+        {
+          "date": "2026-11-28",
+          "priceUsd": 1661.11
+        },
+        {
+          "date": "2026-11-29",
+          "priceUsd": 1646.13
+        },
+        {
+          "date": "2026-11-30",
+          "priceUsd": 1654.84
+        },
+        {
+          "date": "2026-12-01",
+          "priceUsd": 1663.67
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1661.87
+        },
+        {
+          "date": "2026-12-03",
+          "priceUsd": 1645.41
+        },
+        {
+          "date": "2026-12-04",
+          "priceUsd": 1614.5
+        },
+        {
+          "date": "2026-12-05",
+          "priceUsd": 1412.19
+        },
+        {
+          "date": "2026-12-06",
+          "priceUsd": 1328.51
+        },
+        {
+          "date": "2026-12-07",
+          "priceUsd": 1431.28
+        },
+        {
+          "date": "2026-12-08",
+          "priceUsd": 1443.47
+        },
+        {
+          "date": "2026-12-09",
+          "priceUsd": 1428.58
+        },
+        {
+          "date": "2026-12-10",
+          "priceUsd": 1510
+        },
+        {
+          "date": "2026-12-11",
+          "priceUsd": 1448.65
+        },
+        {
+          "date": "2026-12-12",
+          "priceUsd": 1449.09
+        },
+        {
+          "date": "2026-12-13",
+          "priceUsd": 1458.02
+        },
+        {
+          "date": "2026-12-14",
+          "priceUsd": 1453.77
+        }
+      ]
+    }
+  ],
+  "topGainers": [
+    {
+      "symbol": "BTW",
+      "name": "Bitway",
+      "priceUsd": 3.9,
+      "change7dPct": 81.44,
+      "marketCapUsd": 2801629719
+    },
+    {
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "priceUsd": 4.91,
+      "change7dPct": 27.9,
+      "marketCapUsd": 1350178821
+    },
+    {
+      "symbol": "PI",
+      "name": "Pi Network",
+      "priceUsd": 0.061795,
+      "change7dPct": 24.88,
+      "marketCapUsd": 707130363
+    },
+    {
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "priceUsd": 1.36,
+      "change7dPct": 14.91,
+      "marketCapUsd": 960901193
+    },
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "priceUsd": 0.103339,
+      "change7dPct": 11.53,
+      "marketCapUsd": 1404758703
+    }
+  ],
+  "topLosers": [
+    {
+      "symbol": "MNT",
+      "name": "Mantle",
+      "priceUsd": 0.220478,
+      "change7dPct": -20.97,
+      "marketCapUsd": 730225263
+    },
+    {
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "priceUsd": 0.09522,
+      "change7dPct": -18.44,
+      "marketCapUsd": 865303735
+    },
+    {
+      "symbol": "NIGHT",
+      "name": "Midnight",
+      "priceUsd": 0.03788713,
+      "change7dPct": -18.11,
+      "marketCapUsd": 629206755
+    },
+    {
+      "symbol": "KCS",
+      "name": "KuCoin",
+      "priceUsd": 3.97,
+      "change7dPct": -17.38,
+      "marketCapUsd": 554582388
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "priceUsd": 713.6,
+      "change7dPct": -14.37,
+      "marketCapUsd": 12198850273
+    }
+  ],
+  "heatmapTop20": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "priceUsd": 46839,
+      "change7dPct": -2.58,
+      "marketCapUsd": 942602162804
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "priceUsd": 1454.42,
+      "change7dPct": -3.25,
+      "marketCapUsd": 177878692776
+    },
+    {
+      "symbol": "BNB",
+      "name": "BNB",
+      "priceUsd": 444.7,
+      "change7dPct": -4.09,
+      "marketCapUsd": 58481648445
+    },
+    {
+      "symbol": "XRP",
+      "name": "XRP",
+      "priceUsd": 0.775481,
+      "change7dPct": -4.35,
+      "marketCapUsd": 49434259320
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "priceUsd": 57.2,
+      "change7dPct": -8.87,
+      "marketCapUsd": 34000108577
+    },
+    {
+      "symbol": "FIGR_HELOC",
+      "name": "Figure Heloc",
+      "priceUsd": 1.063,
+      "change7dPct": -0.14,
+      "marketCapUsd": 29820953303
+    },
+    {
+      "symbol": "TRX",
+      "name": "TRON",
+      "priceUsd": 0.277544,
+      "change7dPct": 4.23,
+      "marketCapUsd": 26391089147
+    },
+    {
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "priceUsd": 61.53,
+      "change7dPct": -0.4,
+      "marketCapUsd": 14616128517
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "priceUsd": 713.6,
+      "change7dPct": -14.37,
+      "marketCapUsd": 12198850273
+    },
+    {
+      "symbol": "LEO",
+      "name": "LEO Token",
+      "priceUsd": 9.5,
+      "change7dPct": 5.61,
+      "marketCapUsd": 8741093619
+    },
+    {
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "priceUsd": 0.04730845,
+      "change7dPct": -6.06,
+      "marketCapUsd": 7434587345
+    },
+    {
+      "symbol": "XMR",
+      "name": "Monero",
+      "priceUsd": 344.38,
+      "change7dPct": 7.62,
+      "marketCapUsd": 6489380849
+    },
+    {
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
+      "priceUsd": 48.48,
+      "change7dPct": -3.63,
+      "marketCapUsd": 5746050595
+    },
+    {
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "priceUsd": 7.19,
+      "change7dPct": -6.66,
+      "marketCapUsd": 5515092296
+    },
+    {
+      "symbol": "ADA",
+      "name": "Cardano",
+      "priceUsd": 0.123421,
+      "change7dPct": -6.36,
+      "marketCapUsd": 4641060200
+    },
+    {
+      "symbol": "XLM",
+      "name": "Stellar",
+      "priceUsd": 0.122639,
+      "change7dPct": 0.54,
+      "marketCapUsd": 4367285504
+    },
+    {
+      "symbol": "BCH",
+      "name": "Bitcoin Cash",
+      "priceUsd": 186.03,
+      "change7dPct": 0.26,
+      "marketCapUsd": 3744910973
+    },
+    {
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "priceUsd": 2.5,
+      "change7dPct": -12.39,
+      "marketCapUsd": 3290641460
+    },
+    {
+      "symbol": "LTC",
+      "name": "Litecoin",
+      "priceUsd": 38.99,
+      "change7dPct": 11.27,
+      "marketCapUsd": 3038609895
+    },
+    {
+      "symbol": "XAUT",
+      "name": "Tether Gold",
+      "priceUsd": 3664.62,
+      "change7dPct": -2.16,
+      "marketCapUsd": 2964656546
+    }
+  ],
+  "stablecoins": {
+    "totalUsd": 282851900182.93994,
+    "change7dPct": 0.88,
+    "top": [
+      {
+        "symbol": "USDT",
+        "circulatingUsd": 172283695629.86188,
+        "change7dPct": 0.26
+      },
+      {
+        "symbol": "USDC",
+        "circulatingUsd": 69689462310.46999,
+        "change7dPct": 1.3
+      },
+      {
+        "symbol": "USDe",
+        "circulatingUsd": 4747553714.732439,
+        "change7dPct": 2.73
+      },
+      {
+        "symbol": "USDS",
+        "circulatingUsd": 4137123479.866045,
+        "change7dPct": 4.49
+      },
+      {
+        "symbol": "DAI",
+        "circulatingUsd": 3587884221.9667153,
+        "change7dPct": -0.32
+      }
+    ],
+    "series30d": [
+      {
+        "date": "2026-11-15",
+        "value": 288010619312
+      },
+      {
+        "date": "2026-11-16",
+        "value": 287949280033
+      },
+      {
+        "date": "2026-11-17",
+        "value": 287350045197
+      },
+      {
+        "date": "2026-11-18",
+        "value": 287163407425
+      },
+      {
+        "date": "2026-11-19",
+        "value": 286144859320
+      },
+      {
+        "date": "2026-11-20",
+        "value": 284315875119
+      },
+      {
+        "date": "2026-11-21",
+        "value": 283405499128
+      },
+      {
+        "date": "2026-11-22",
+        "value": 283385153207
+      },
+      {
+        "date": "2026-11-23",
+        "value": 283621527359
+      },
+      {
+        "date": "2026-11-24",
+        "value": 284109233969
+      },
+      {
+        "date": "2026-11-25",
+        "value": 283346664577
+      },
+      {
+        "date": "2026-11-26",
+        "value": 283090719059
+      },
+      {
+        "date": "2026-11-27",
+        "value": 282808444670
+      },
+      {
+        "date": "2026-11-28",
+        "value": 283083524496
+      },
+      {
+        "date": "2026-11-29",
+        "value": 282521242919
+      },
+      {
+        "date": "2026-11-30",
+        "value": 282156398364
+      },
+      {
+        "date": "2026-12-01",
+        "value": 281524251834
+      },
+      {
+        "date": "2026-12-02",
+        "value": 282355365703
+      },
+      {
+        "date": "2026-12-03",
+        "value": 282045530649
+      },
+      {
+        "date": "2026-12-04",
+        "value": 281257049278
+      },
+      {
+        "date": "2026-12-05",
+        "value": 280661062809
+      },
+      {
+        "date": "2026-12-06",
+        "value": 279898094163
+      },
+      {
+        "date": "2026-12-07",
+        "value": 280371148491
+      },
+      {
+        "date": "2026-12-08",
+        "value": 281143912448
+      },
+      {
+        "date": "2026-12-09",
+        "value": 281971274385
+      },
+      {
+        "date": "2026-12-10",
+        "value": 282484344885
+      },
+      {
+        "date": "2026-12-11",
+        "value": 282338900466
+      },
+      {
+        "date": "2026-12-12",
+        "value": 282641695039
+      },
+      {
+        "date": "2026-12-13",
+        "value": 282875546057
+      },
+      {
+        "date": "2026-12-14",
+        "value": 282851900182.93994
+      }
+    ]
+  },
+  "defi": {
+    "tvlUsd": 59170195934,
+    "change7dPct": 0.77,
+    "dexVolume7dUsd": 41882957460.08001,
+    "dexChange7dPct": -43.83,
+    "series30d": [
+      {
+        "date": "2026-11-15",
+        "value": 69767194103
+      },
+      {
+        "date": "2026-11-16",
+        "value": 71056412577
+      },
+      {
+        "date": "2026-11-17",
+        "value": 71060626481
+      },
+      {
+        "date": "2026-11-18",
+        "value": 71345372217
+      },
+      {
+        "date": "2026-11-19",
+        "value": 70325917192
+      },
+      {
+        "date": "2026-11-20",
+        "value": 69587817992
+      },
+      {
+        "date": "2026-11-21",
+        "value": 66531495728
+      },
+      {
+        "date": "2026-11-22",
+        "value": 67880494141
+      },
+      {
+        "date": "2026-11-23",
+        "value": 69551717230
+      },
+      {
+        "date": "2026-11-24",
+        "value": 69313055407
+      },
+      {
+        "date": "2026-11-25",
+        "value": 67967314092
+      },
+      {
+        "date": "2026-11-26",
+        "value": 68223267187
+      },
+      {
+        "date": "2026-11-27",
+        "value": 68258506443
+      },
+      {
+        "date": "2026-11-28",
+        "value": 67980629520
+      },
+      {
+        "date": "2026-11-29",
+        "value": 67252022978
+      },
+      {
+        "date": "2026-11-30",
+        "value": 68031196390
+      },
+      {
+        "date": "2026-12-01",
+        "value": 67106507680
+      },
+      {
+        "date": "2026-12-02",
+        "value": 67338673101
+      },
+      {
+        "date": "2026-12-03",
+        "value": 66555156738
+      },
+      {
+        "date": "2026-12-04",
+        "value": 63903562314
+      },
+      {
+        "date": "2026-12-05",
+        "value": 57782363989
+      },
+      {
+        "date": "2026-12-06",
+        "value": 56371506992
+      },
+      {
+        "date": "2026-12-07",
+        "value": 58717607486
+      },
+      {
+        "date": "2026-12-08",
+        "value": 58836240953
+      },
+      {
+        "date": "2026-12-09",
+        "value": 58750096579
+      },
+      {
+        "date": "2026-12-10",
+        "value": 60265923123
+      },
+      {
+        "date": "2026-12-11",
+        "value": 58850120942
+      },
+      {
+        "date": "2026-12-12",
+        "value": 58995730003
+      },
+      {
+        "date": "2026-12-13",
+        "value": 59998499842
+      },
+      {
+        "date": "2026-12-14",
+        "value": 59170195934
+      }
+    ]
+  },
+  "fearGreed": {
+    "value": 6,
+    "labelMn": "Хэт айдас",
+    "value7dAgo": 6,
+    "series7d": [
+      {
+        "date": "2026-12-08",
+        "value": 7
+      },
+      {
+        "date": "2026-12-09",
+        "value": 5
+      },
+      {
+        "date": "2026-12-10",
+        "value": 5
+      },
+      {
+        "date": "2026-12-11",
+        "value": 5
+      },
+      {
+        "date": "2026-12-12",
+        "value": 7
+      },
+      {
+        "date": "2026-12-13",
+        "value": 7
+      },
+      {
+        "date": "2026-12-14",
+        "value": 6
+      }
+    ]
+  },
+  "fx": {
+    "usdMnt": 3588.425735,
+    "source": "exchangerate-api",
+    "asOf": "2026-12-14T00:02:31.000Z"
+  },
+  "trending": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin"
+    },
+    {
+      "symbol": "TAIKO",
+      "name": "Taiko"
+    },
+    {
+      "symbol": "STRK",
+      "name": "Starknet"
+    },
+    {
+      "symbol": "XRP",
+      "name": "XRP"
+    },
+    {
+      "symbol": "PONS",
+      "name": "Pons"
+    },
+    {
+      "symbol": "NEAR",
+      "name": "NEAR Protocol"
+    },
+    {
+      "symbol": "HYPE",
+      "name": "Hyperliquid"
+    }
+  ],
+  "newsCandidates": [
+    {
+      "id": "38fe9cee1c15",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-12-13T17:01:42.000Z",
+      "tags": [
+        "regulation",
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "92664ead2e5e",
+      "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+      "url": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-13T13:15:39.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "3805da523ada",
+      "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+      "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-13T15:15:58.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "939e16617b75",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "tags": [
+        "macro"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "92fa880da801",
+      "title": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
+      "url": "https://cryptoslate.com/fluids-29-6-million-usdc-vault-had-just-one-cent-available-for-instant-withdrawals",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-10T04:30:57.000Z",
+      "tags": [
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b990ba5bac6a",
+      "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+      "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "cf5286827cd2",
+      "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+      "url": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-13T08:30:56.000Z",
+      "tags": [
+        "mining"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4c79cc6fefca",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-13T23:16:27.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "7b80ad3c1424",
+      "title": "The SEC’s own restrictions could make blockchain stock trading more expensive",
+      "url": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-12T17:30:15.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e226a02d38f8",
+      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
+      "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-12T23:10:21.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "699380bba8dc",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-13T07:07:00.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a1336bbfe1ea",
+      "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+      "url": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-12T11:30:40.000Z",
+      "tags": [
+        "macro"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b4c2af1ad8c2",
+      "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
+      "url": "https://cryptoslate.com/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-10T02:50:56.000Z",
+      "tags": [
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "53b70486651b",
+      "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
+      "url": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-11T09:10:48.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "5aabf08c215e",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-12T17:43:48.000Z",
+      "tags": [
+        "mining"
+      ],
+      "isMongolia": false
+    }
+  ],
+  "hacks": [
+    {
+      "name": "Hylo Protocol",
+      "date": "2026-12-11",
+      "amountUsd": 5190000
+    },
+    {
+      "name": "Astroport",
+      "date": "2026-12-08",
+      "amountUsd": 6850
+    },
+    {
+      "name": "Skate AMM",
+      "date": "2026-12-08",
+      "amountUsd": null
+    },
+    {
+      "name": "DorkFi",
+      "date": "2026-12-07",
+      "amountUsd": 9250
+    },
+    {
+      "name": "MSTFinance",
+      "date": "2026-12-07",
+      "amountUsd": 1185474
+    }
+  ],
+  "suggestedSentences": [
+    "Биткойн 7 хоногт 2.6 хувиар буурч, 46,839 ам.долларт хүрлээ.",
+    "Криптогийн нийт зах зээлийн үнэлгээ 1.72 их наяд ам.доллар болж, 7 хоногт 2.8 хувиар буурлаа.",
+    "Биткойны давамгайлал 54.9 хувь боллоо (өмнөх 7 хоногт 54.4 хувь).",
+    "Стейблкойны нийт нийлүүлэлт 282.9 тэрбум ам.доллар, 7 хоногт 0.9 хувиар өслөө.",
+    "Айдас ба шунахайн индекс 6 (Хэт айдас) байна, өмнөх 7 хоногт 6 байсан.",
+    "DeFi-д түгжигдсэн нийт хөрөнгө (TVL) 59.2 тэрбум ам.доллар байна, 7 хоногт 0.8 хувиар нэмэгдлээ.",
+    "Этериум 7 хоногт 3.3 хувиар буурч, 1,454 ам.долларт хүрлээ.",
+    "Топ 100-аас хамгийн их өссөн нь BTW (+81.4%)."
+  ],
+  "sources": [
+    {
+      "id": "coingecko",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    },
+    {
+      "id": "defillama-tvl",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    },
+    {
+      "id": "defillama-stablecoins",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    },
+    {
+      "id": "feargreed",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    },
+    {
+      "id": "defillama-dexs",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    },
+    {
+      "id": "fx",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    },
+    {
+      "id": "defillama-hacks",
+      "ok": true,
+      "fetchedAt": "2026-12-14T11:03:56.676Z"
+    }
+  ]
+}
