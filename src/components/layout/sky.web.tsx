@@ -4,7 +4,10 @@
 //   нуугдах/гарахад дахин зурж «үсрэхгүй» — зөвхөн өргөн өөрчлөгдөх эсвэл цонх өндөрсөхөд дахин зурна.
 // - Хүрээ: эхлээд CSS градиент (мобайл, reduced-motion, видео ачаалагдах хүртэл); desktop-д видео
 //   `mix-blend-mode: screen`-ээр (хар хэсэг нь тунгалаг) 0.8с-д гарч ирнэ. Тэнгэрийг кодоор хөдөлгөхгүй.
+import { usePathname } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
+
+import { useDesktopMedia } from '@/theme/use-theme';
 
 const RIM_VIDEO =
   'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/e859f229-8ebd-43fb-a5a0-58006ba75327.mp4';
@@ -15,6 +18,15 @@ const RIM_FALLBACK = [
   'radial-gradient(ellipse 140% 94% at 50% 100%, transparent 0 97.2%, rgba(236,190,255,0.95) 98.3%, rgba(160,32,255,0.65) 99.2%, rgba(122,28,248,0.28) 101.5%, transparent 107%)',
   'radial-gradient(ellipse 60% 30% at 50% 0%, rgba(147,18,255,0.16), transparent 75%)',
 ].join(', ');
+
+// Видеоны гэрэлт ирмэг нь өргөнийх нь 12.9%-д байдаг тул өргөн дэлгэцэд гарчгийн ард бууж, текст уншигдахгүй
+// болдог байсан (PROGRESS D79). Иймээс:
+// - ирмэгийг гарчгийн дээр тогтмол өндөрт (px) барина;
+// - ирмэгээс доош, текстийн ард туяаг 35% болгоно (давталт бүрд ≈1 секунд хурц туяа цацардаг).
+const RIM_EDGE = '12.9vw';
+const RIM_Y = { hero: 178, page: 88 } as const;
+const rimAt = (y: number) => `translate(-50%, min(0px, calc(${y}px - ${RIM_EDGE})))`;
+const RIM_MASK = `linear-gradient(180deg, #000 calc(${RIM_EDGE} + 2px), rgba(0,0,0,0.35) calc(${RIM_EDGE} + 20px), transparent)`;
 
 // Canvas-ын хамгийн их пикселийн тоо (≈16 MB): том HiDPI дэлгэцэд санах ой хэмнэнэ (одод жижиг тул ялгаагүй)
 const MAX_PIXELS = 4_000_000;
@@ -58,6 +70,8 @@ export function Sky() {
   const canvas = useRef<HTMLCanvasElement>(null);
   const [video, setVideo] = useState(false); // desktop, landscape, motion зөвшөөрөгдсөн
   const [ready, setReady] = useState(false);
+  const home = usePathname() === '/';
+  const desktop = useDesktopMedia(); // <1024px-д нүүрний гарчиг ч дээр байрлана
 
   useEffect(() => {
     const c = canvas.current;
@@ -125,12 +139,13 @@ export function Sky() {
             position: 'absolute',
             top: 0,
             left: '50%',
-            transform: 'translateX(-50%)',
-            // Цонхны өргөнөөр — хүрээ үргэлж гарчгийн дээд талд (томруулбал гэрэлт төв гарчгийн ард ордог)
+            transform: rimAt(home && desktop ? RIM_Y.hero : RIM_Y.page),
             width: '100vw',
+            maskImage: RIM_MASK,
+            WebkitMaskImage: RIM_MASK,
             mixBlendMode: 'screen',
             opacity: ready ? 1 : 0,
-            transition: 'opacity .8s ease',
+            transition: 'opacity .8s ease, transform .8s ease',
           }}
         />
       ) : null}

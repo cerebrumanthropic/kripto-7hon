@@ -5,6 +5,7 @@ import { View } from 'react-native';
 
 import { Footer } from '@/components/layout/footer';
 import { Header } from '@/components/layout/header';
+import { Network3D } from '@/components/layout/network-3d';
 import { Sky } from '@/components/layout/sky';
 import { useTheme } from '@/theme/use-theme';
 
@@ -18,6 +19,7 @@ export default function RootLayout() {
     <QueryClientProvider client={queryClient}>
       <View style={{ flex: 1, minHeight: '100%', backgroundColor: 'transparent' }}>
         <Sky />
+        <Network3D />
         <Header />
         <View style={{ flex: 1 }}>
           <Slot />
