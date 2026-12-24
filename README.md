@@ -12,7 +12,7 @@
 ## Архитектур
 
 ```
-GitHub Actions ─┬─ live-data.yml (цаг бүр :07)  → kripto live (Python) → public-data/ → GitHub Pages (JSON, CORS *)
+GitHub Actions ─┬─ live-data.yml (цаг тутам)    → kripto live (Python) → public-data/ → GitHub Pages (JSON, CORS *)
                 │                                  └─ data-history branch (өдөрт 1 commit)
                 ├─ weekly-report.yml (Ням 23:55 UTC) → kripto weekly (Python) → Pull Request (редактор) 
                 ├─ deploy.yml (main руу push / 1, 15-нд keepalive) → expo export → EAS Hosting
@@ -69,8 +69,11 @@ docs/               SPEC, PROGRESS, EDITOR
 
 Pages: **Settings → Pages → Source: GitHub Actions**.
 
+Цаг тутмын дата: **Settings → Environments → `hourly` → Wait timer: 55 → Save protection rules**. `live-data` ажиллалт бүр ийн хүлээгээд дараагийнхаа ажиллалтыг өөрөө эхлүүлдэг. Энэ тохиргоогүй бол дата зөвхөн GitHub-ийн cron-оор, хэдэн цаг тутам шинэчлэгдэнэ.
+
 ## Засвар үйлчилгээ
 
+- **Амьд дата хоцорвол:** **Actions → live-data → Run workflow** дарна. Дата шууд шинэчлэгдэж, цаг тутмын хэмнэл дахин эхэлнэ. Жагсаалтад хамгийн сүүлийн ажиллалт «Waiting» төлөвтэй байх нь хэвийн: дараагийн цагаа хүлээж байна.
 - **Scheduled workflow унтарвал:** Public repo 60 хоног идэвхгүй бол GitHub хуваарьт ажлыг унтраадаг. `data-history`-д өдөр бүр commit хийгддэг. Унтарсан тохиолдолд **Actions → live-data → Enable workflow** дарна.
 - **EAS хадгалах сан (Free 1 GB):** Production deployment-ууд устахгүй хуримтлагддаг. Нэг deploy ≈ 9 MB, сард 6–8 удаа → ≈1–1.5 жилд 1 GB-д хүрнэ. Хэрэглээг expo.dev → Hosting хэсгээс хянана. Хуучныг `npx eas-cli deploy:delete <id>`-ээр устгана.
 - **CoinGecko квот:** Сард ≈2,300 / 10,000 дуудлага. Developer Dashboard-оос хянана.
