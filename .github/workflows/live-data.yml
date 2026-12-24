@@ -4,28 +4,30 @@
 name: live-data
 
 on:
+  workflow_dispatch: {} # цаг тутам: өмнөх ажиллалтын `next` job дуудна (доор)
   schedule:
-    # GitHub ачаалал ихтэй үед scheduled ажлыг хойшлуулж/алгасдаг (2026.10: цагийн ажил 3–5 цаг тутам л
-    # ажилласан) → цагт 3 оролдлого (PROGRESS D61). CoinGecko: 3 дуудлага × 3 × 24 × 31 ≈ 6,700 < 10,000/сар.
+    # Зөвхөн нөөц — `next` тасарвал сэргээнэ. GitHub cron-ыг олон цагаар хойшлуулж/алгасдаг (2026.11–12: ≈8 цаг
+    # тутам л ажилласан, PROGRESS D80). CoinGecko: 3 дуудлага × ихдээ 3 × 24 × 31 ≈ 6,700 < 10,000/сар.
     - cron: "7,27,47 * * * *"
-  workflow_dispatch: {}
+  push: # энэ файл өөрчлөгдвөл шинэ хувилбараараа шууд ажиллана
+    branches: [main]
+    paths: [".github/workflows/live-data.yml"]
 
 permissions:
   contents: write # data-history руу push
   pages: write
   id-token: write
 
-concurrency:
-  group: live-data
-  cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    concurrency: # job түвшинд: хүлээж буй `next` нь гараар эхлүүлсэн ажиллалтыг саатуулахгүй
+      group: live-data
+      cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
     steps:
       - name: Checkout main
         uses: actions/checkout@v7
@@ -74,6 +76,55 @@ jobs:
         with:
           path: public-data
 
+      # Дөнгөж хуулсан artifact заримдаа хэдэн секунд «олддоггүй» (100 ажиллалтын 14 нь энэ алхамд унасан) → 1 давталт
       - name: Deploy to Pages
         id: deploy
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+
+      - name: Wait before retry
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+
+      - name: Deploy to Pages (retry)
+        id: deploy-retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+  # Цаг тутмын хэмнэл: `hourly` environment-ийн Wait timer (55 минут, Settings → Environments) энэ job-ийг хүлээлгэж,
+  # дараа нь дараагийн ажиллалтыг дуудна. Хүлээх хугацаанд runner ашиглахгүй. Зогсоох: Actions → live-data → Disable workflow.
+  next:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: hourly
+      deployment: false # deployment бүртгэл үүсгэхгүй; Wait timer хэвээр үйлчилнэ
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WORKFLOW: repos/${{ github.repository }}/actions/workflows/live-data.yml
+    steps:
+      - name: Start the next run
+        run: |
+          start_next() {
+            # Зөвхөн хамгийн сүүлийн (цуцлагдаагүй) ажиллалт дараагийнхыг дуудна — гинж үргэлж ганц байна
+            read -r id started < <(gh api "$WORKFLOW/runs?branch=main&per_page=20" --jq \
+              '[.workflow_runs[] | select(.conclusion != "cancelled")] | max_by(.id) | "\(.id) \(.run_started_at)"') || return 1
+            if [ "$id" != "$GITHUB_RUN_ID" ]; then
+              echo "Шинэ ажиллалт байна ($id): дараагийнхыг тэр дуудна"
+              return 0
+            fi
+            # Хүлээлгүй энд ирсэн бол завсаргүй давтагдахаас сэргийлж зогсоно
+            if [ $(($(date +%s) - $(date -d "$started" +%s))) -lt 1800 ]; then
+              echo "::warning::Wait timer ажиллаагүй тул дараагийн ажиллалтыг дуудсангүй. Settings → Environments → hourly → Wait timer: 55"
+              return 0
+            fi
+            gh api -X POST "$WORKFLOW/dispatches" -f ref=main
+          }
+          for _ in 1 2 3; do
+            start_next && exit 0
+            sleep 20
+          done
+          exit 1
