@@ -3,6 +3,393 @@
   "week": "2026-W52",
   "items": [
     {
+      "id": "890a8ba1d77a",
+      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+      "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T22:00:12.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "39d7a5d8a94a",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T21:50:46.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "5ead2a388f4d",
+      "title": "Finland’s plan to automate crypto taxes has one big problem",
+      "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T20:30:24.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "2ee3530b4aac",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-12-25T19:01:02.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "8b7c26140dce",
+      "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+      "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T19:00:16.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "79cfbace0a8a",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-12-25T18:01:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4d8925054fa3",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a8900b7db4a3",
+      "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+      "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T17:30:19.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "699f780c1209",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a39ba2b1f4d6",
+      "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+      "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T16:30:37.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "9ed6dc468b94",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T16:04:58.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "88156349021b",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-12-25T16:01:04.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f31efce845a2",
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-12-25T15:01:03.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "628e7de32dba",
+      "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
+      "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T15:00:50.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "8fd9af3fef4b",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "tags": [
+        "security",
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "51ff8c4107c2",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T14:24:30.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f6d267c7dd09",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2026-12-25T14:01:03.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b94098efbe6d",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "source": "Bitcoin Magazine",
+      "sourceUrl": "https://bitcoinmagazine.com",
+      "publishedAt": "2026-12-25T14:00:05.000Z",
+      "tags": [
+        "macro"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "67097f57a6b9",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T13:31:41.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "3fdec74a4481",
+      "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+      "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T13:30:13.000Z",
+      "tags": [
+        "macro"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "1ae0f10615a2",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4cac5acf7c15",
+      "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+      "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T12:30:46.000Z",
+      "tags": [
+        "regulation",
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "ecbf45691707",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T12:30:00.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "2cd05db704e0",
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T11:30:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "977c7ab55e6b",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T09:42:25.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6821fee5fd54",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T09:37:58.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "22007d11ca60",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T08:44:07.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "38a2fd8fe751",
+      "title": "The US government is now DeFi’s toughest competitor",
+      "url": "https://cryptoslate.com/defi-us-government-competition",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2026-12-25T08:30:42.000Z",
+      "tags": [
+        "defi"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "8c4a11d50670",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T06:45:19.000Z",
+      "tags": [
+        "regulation",
+        "mining"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "d6105dce4bdd",
+      "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2026-12-25T06:12:21.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "21bb99e036db",
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2026-12-25T02:01:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6b63a5804a01",
+      "title": "6 of the biggest crypto security questions this year",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2026-12-25T01:49:00.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
       "id": "a8bf51f4f91c",
       "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
       "url": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike",
