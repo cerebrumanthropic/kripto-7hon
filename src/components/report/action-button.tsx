@@ -1,6 +1,6 @@
 import { Pressable } from 'react-native';
 
-import { T, webPress } from '@/components/ui/primitives';
+import { dataAttrs, T, webPress } from '@/components/ui/primitives';
 import { radius, space } from '@/theme/tokens';
 import { useTheme } from '@/theme/use-theme';
 
@@ -22,6 +22,7 @@ export function ActionButton({
       disabled={disabled}
       role="button"
       aria-disabled={disabled}
+      {...(primary ? dataAttrs({ solid: '' }) : {})}
       style={(s) => {
         const { hovered, focused } = webPress(s);
         return {

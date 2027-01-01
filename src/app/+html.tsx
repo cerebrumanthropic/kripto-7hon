@@ -19,6 +19,15 @@ body { margin: 0; background: transparent; color: #EEF1FA; }
 [data-lift]:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(11,26,61,.16); filter: brightness(1.04); }
 [data-news] a:hover { text-decoration-line: underline; }
 [data-news]:last-child { border-bottom-width: 0; }
+/* Хулганы бэхэн мөр (src/components/layout/ink-cursor.web.tsx, D81) агуулгын ард цайвар зурагдана. Текст уншигдахын тулд:
+   - карт нь утаат шил: бэх доогуур нь бүдэг гүйнэ. Хар дэвсгэр дээр glass.surface/surfaceAlt-тай ижил харагдана;
+   - картгүй текстийг хар туяа хүрээлнэ: бэхгүй үед харагдахгүй. Тод дэвсгэртэй товч, шошгонд (data-solid) тавихгүй. */
+@media screen and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-glass="surface"]:not([data-glass] *) { background-color: rgba(15,15,15,.84) !important; }
+  [data-glass="surfaceAlt"]:not([data-glass] *) { background-color: rgba(27,27,27,.84) !important; }
+  #main { text-shadow: 1px 1px 1px #000, -1px -1px 1px #000, 1px -1px 1px #000, -1px 1px 1px #000, 0 0 6px #000; }
+  [data-glass], [data-solid] { text-shadow: none; }
+}
 /* Desktop (≥1024px) хэмжээг CSS-ээр: статик HTML мобайл өргөнөөр үүсдэг тул JS breakpoint-оор сольвол desktop-д
    hydration-ий дараа агуулга үсэрдэг (CLS, PROGRESS D77). Утгууд нь tokens.ts-ийн heroLg/display/small-тай ижил. */
 @media (max-width: 1023.98px) { [data-desktop="only"] { display: none !important; } }

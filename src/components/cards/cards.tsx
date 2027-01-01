@@ -138,7 +138,7 @@ export function ReportCard({ entry, takeaways }: { entry: ReportIndexEntry; take
     // `Link asChild` + функц style вэбд алга болдог тул статик style
     <Link href={`/tailan/${entry.week}`} asChild>
       <Pressable
-        {...dataAttrs({ lift: '' })}
+        {...dataAttrs({ lift: '', glass: 'surface' })}
         style={{
           borderRadius: radius.lg,
           borderWidth: 1,

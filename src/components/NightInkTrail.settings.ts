@@ -1,0 +1,32 @@
+import type { InkSettings } from "@/lib/ink-wash/engine";
+
+export const SETTINGS: InkSettings = {
+  "nib": "round",
+  "size": 27,
+  "nibAngle": 35,
+  "pressure": 0.81,
+  "dryBrush": 0.59,
+  "spatter": 0,
+  "palette": "single",
+  "ink": "#e4e8ee",
+  "accent": "#cf3a1f",
+  "cycle": 1.5,
+  "pigment": 0.75,
+  "sheen": 0.3,
+  "wetness": 0.7,
+  "flow": 0.6,
+  "drying": 0.35,
+  "pooling": 0.5,
+  "edge": 0.5,
+  "granulation": 0.5,
+  "bleed": 0.2,
+  "trail": 2,
+  "dissolve": 4,
+  "paper": "black",
+  "paperColor": "#0d1017",
+  "texture": 0.5,
+  "seed": 77,
+  "ghost": "idle",
+  "maxDpr": 2,
+  "adaptive": true
+};

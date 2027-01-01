@@ -23,6 +23,7 @@ function Cover({ item, height, iconSize, showSource = true }: { item: NewsItem; 
   return (
     <View
       aria-hidden
+      {...dataAttrs({ glass: 'surfaceAlt' })}
       style={{
         height,
         borderRadius: radius.md,
@@ -101,7 +102,7 @@ function Featured({ item, coverHeight }: { item: NewsItem; coverHeight: number }
   return (
     <View
       role="listitem"
-      {...dataAttrs({ news: '' })}
+      {...dataAttrs({ news: '', glass: 'surface' })}
       style={{ backgroundColor: c.surface, borderWidth: 1, borderColor: c.border, borderRadius: radius.lg, overflow: 'hidden', boxShadow: c.shadow }}>
       <Cover item={item} height={coverHeight} iconSize={Math.round(coverHeight * 0.36)} />
       <View style={{ padding: isMobile ? space.lg : space.xl, gap: space.sm, alignItems: 'center' }}>

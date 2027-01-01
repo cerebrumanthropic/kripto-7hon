@@ -93,6 +93,7 @@ function mediaQueryStore(query: string) {
 // CSS-ийн `(min-width: 1024px)`-тэй яг ижил (scrollbar-ийг оруулж тооцно; `useLayout` нь түүнийг хасдаг)
 const desktopStore = mediaQueryStore(`(min-width: ${breakpoints.desktop}px)`);
 const reducedMotionStore = mediaQueryStore('(prefers-reduced-motion: reduce)');
+const cursorStore = mediaQueryStore('(hover: hover) and (pointer: fine)');
 
 /** `[data-desktop="only"]` CSS-тэй зэрэгцэх зүйлд (жишээ нь зөвхөн desktop-д ачаалах зураг). SSR/hydration үед false. */
 export function useDesktopMedia(): boolean {
@@ -102,4 +103,9 @@ export function useDesktopMedia(): boolean {
 /** Хэрэглэгч хөдөлгөөн багасгахыг хүссэн эсэх (`prefers-reduced-motion`). SSR/hydration үед false. */
 export function useReducedMotion(): boolean {
   return useSyncExternalStore(reducedMotionStore.subscribe, reducedMotionStore.get, () => false);
+}
+
+/** Хулганы курсортой төхөөрөмж эсэх (утас, таблет биш). SSR/hydration үед false. */
+export function useHasCursor(): boolean {
+  return useSyncExternalStore(cursorStore.subscribe, cursorStore.get, () => false);
 }
