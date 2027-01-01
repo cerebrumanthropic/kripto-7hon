@@ -7,6 +7,7 @@ import Svg, { Line, Polyline, Rect } from 'react-native-svg';
 import { linePoints } from '@/components/charts/scale';
 import { GaugeArc } from '@/components/charts/gauge';
 import { BrandMark } from '@/components/ui/brand-mark';
+import { dataAttrs } from '@/components/ui/primitives';
 import { formatDay, weekShortLabel } from '@/lib/dates';
 import { arrow, direction, groupDigits, mnt, pct, pctPlain, price, usdCompact } from '@/lib/format';
 import { t } from '@/lib/i18n-mn';
@@ -119,6 +120,7 @@ export function Infographic({
   return (
     <View
       ref={ref}
+      {...dataAttrs({ solid: '' })}
       style={{
         width: INFOGRAPHIC_W,
         height: INFOGRAPHIC_H,

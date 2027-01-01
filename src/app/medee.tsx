@@ -5,7 +5,7 @@ import { Pressable, TextInput, View } from 'react-native';
 import { NewsRow } from '@/components/cards/cards';
 import { LiveStatus, LoadError } from '@/components/layout/live-status';
 import { Page } from '@/components/layout/page';
-import { Card, Chip, T } from '@/components/ui/primitives';
+import { Card, Chip, dataAttrs, T } from '@/components/ui/primitives';
 import { useNews } from '@/lib/data-client';
 import { t } from '@/lib/i18n-mn';
 import { pageMeta } from '@/lib/meta';
@@ -56,6 +56,7 @@ export default function News() {
           placeholder={t.news.search}
           aria-label={t.news.search}
           placeholderTextColor={c.textMuted}
+          {...dataAttrs({ glass: 'surface' })}
           style={{
             fontFamily: fonts.regular,
             fontSize: 16,

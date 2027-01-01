@@ -5,6 +5,7 @@
 import { usePathname } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 
+import { idle, startEffect } from '@/components/layout/effect-gate';
 import { useDesktopMedia, useReducedMotion } from '@/theme/use-theme';
 
 const HEIGHT = 860;
@@ -19,32 +20,6 @@ const MASK_X =
 const MASK_Y_HOME = 'linear-gradient(180deg, #000 400px, rgba(0,0,0,0.42) 500px, transparent 100%)';
 const MASK_Y_PAGE = 'linear-gradient(180deg, rgba(0,0,0,0.75) 160px, transparent 360px)';
 
-/** Программ хангамжаар (CPU) дүрсэлдэг WebGL дээр 3D нь хуудсыг удаашруулах тул алгасна. */
-function hasGpu(): boolean {
-  const gl = document
-    .createElement('canvas')
-    .getContext('webgl', { failIfMajorPerformanceCaveat: true });
-  if (!gl) return false;
-  // Дээрх туг программ рендерерийг үргэлж барьдаггүй (Chrome + SwiftShader) тул нэрээр нь давхар шалгана
-  const info = gl.getExtension('WEBGL_debug_renderer_info');
-  const name = String(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
-  gl.getExtension('WEBGL_lose_context')?.loseContext();
-  return !/swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
-}
-
-function savesData(): boolean {
-  return (navigator as { connection?: { saveData?: boolean } }).connection?.saveData === true;
-}
-
-/** Хөтөч чөлөөтэй болохыг хүлээнэ (Safari-д requestIdleCallback байхгүй). */
-function idle(): Promise<void> {
-  return new Promise((done) => {
-    if (typeof window.requestIdleCallback === 'function')
-      window.requestIdleCallback(() => done(), { timeout: 2000 });
-    else setTimeout(done, 50);
-  });
-}
-
 export function Network3D() {
   const host = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
@@ -57,21 +32,16 @@ export function Network3D() {
     const el = host.current;
     if (!el || !enabled) return;
     let destroy: (() => void) | undefined;
-    let gone = false;
-    const load = async () => {
-      await idle();
-      if (gone || savesData() || !hasGpu()) return;
+    // Бүтэлгүйтвэл одот тэнгэр дангаараа үлдэнэ
+    const stop = startEffect(async (stopped) => {
       const { createNet } = await import('./vanta-net');
       await idle(); // кодыг уншсаны дараа завсарлана: хуудсыг нэг дор удаан түгжихгүй
-      if (gone) return;
+      if (stopped()) return;
       destroy = createNet(el, COLOR);
       setReady(true);
-    };
-    // Hydration ба анхны дата татлага өнгөрсний дараа. Chunk эсвэл WebGL бүтэлгүйтвэл одот тэнгэр дангаараа үлдэнэ
-    const timer = setTimeout(() => load().catch(() => {}), 800);
+    });
     return () => {
-      gone = true;
-      clearTimeout(timer);
+      stop();
       destroy?.();
       setReady(false);
     };

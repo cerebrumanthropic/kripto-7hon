@@ -25,7 +25,8 @@ export const webPress = (s: PressableStateCallbackType) => s as WebPressState;
 
 /**
  * `data-*` атрибут (react-native-web `dataSet`). `+html.tsx`-ийн CSS hover/print дүрэмд:
- * `lift` — hover-т дээш хөдөлнө, `band` — бараан тууз, `news` — мэдээний мөр.
+ * `lift` — hover-т дээш хөдөлнө, `band` — бараан тууз, `news` — мэдээний мөр,
+ * `glass` — дэвсгэр дээрх карт (утга нь өнгөний токен), `solid` — тод дэвсгэртэй, бараан тексттэй зүйл.
  */
 export const dataAttrs = (d: Record<string, string>): object => (Platform.OS === 'web' ? { dataSet: d } : {});
 
@@ -103,7 +104,7 @@ export function ButtonLink({ href, label, primary }: { href: Href; label: string
   return (
     <Link
       href={href}
-      {...dataAttrs({ lift: '' })}
+      {...dataAttrs(primary ? { lift: '', solid: '' } : { lift: '' })}
       style={[
         type.bodyStrong,
         {
@@ -134,6 +135,7 @@ export function Card({
   const { c } = useTheme();
   return (
     <View
+      {...dataAttrs({ glass: tone })}
       style={[
         {
           backgroundColor: c[tone],
@@ -291,6 +293,7 @@ export function Chip({
       onPress={onPress}
       role="checkbox"
       aria-checked={selected}
+      {...(selected ? dataAttrs({ solid: '' }) : {})}
       style={(s) => {
         const { hovered, focused } = webPress(s);
         return {
@@ -319,6 +322,7 @@ export function Badge({ label, tone = 'neutral' }: { label: string; tone?: 'neut
   const fg: ColorKey = tone === 'warn' ? 'warnText' : tone === 'brand' ? 'onBrand' : 'textMuted';
   return (
     <View
+      {...(tone === 'brand' ? dataAttrs({ solid: '' }) : {})}
       style={{
         backgroundColor: bg,
         borderRadius: radius.sm,
