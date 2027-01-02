@@ -3,6 +3,318 @@
   "week": "2026-W53",
   "items": [
     {
+      "id": "e547823d81fd",
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2027-01-01T23:01:02.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "562469db2796",
+      "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+      "url": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T20:30:32.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a35d395bb38c",
+      "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2027-01-01T20:04:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e50c30c1b3ed",
+      "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+      "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T19:30:09.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "34366fc4185b",
+      "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+      "url": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T18:30:09.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "b663f9008b9a",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2027-01-01T18:01:03.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "747a8f616710",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2027-01-01T18:01:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "eea130d104f1",
+      "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+      "url": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T17:30:03.000Z",
+      "tags": [
+        "macro"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "5cbf6451ffdc",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2027-01-01T17:13:39.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "9b5ca15e7bc2",
+      "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+      "url": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T16:30:28.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "4ac7635909cb",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2027-01-01T16:14:13.000Z",
+      "tags": [
+        "mining"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "e5c3381f9107",
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2027-01-01T16:13:16.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "0a3050d1d652",
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2027-01-01T16:01:04.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "895231293585",
+      "title": "10 outrageous forecasts for 2027",
+      "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com",
+      "publishedAt": "2027-01-01T15:46:53.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "48378af67b16",
+      "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
+      "url": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T15:30:01.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "0f36f1904f14",
+      "title": "Prediction market mania: Where do they go from here?",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co",
+      "publishedAt": "2027-01-01T15:01:02.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "fc765022be41",
+      "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
+      "url": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T14:30:06.000Z",
+      "tags": [
+        "regulation"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "7e3abe12826e",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "source": "Decrypt",
+      "sourceUrl": "https://decrypt.co",
+      "publishedAt": "2027-01-01T14:01:03.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "f64151c24a03",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2027-01-01T13:33:03.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "60dc65a12ccd",
+      "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+      "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T13:30:26.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "6a1bb585652b",
+      "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
+      "url": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T12:30:23.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "36c9fa96150d",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2027-01-01T12:20:41.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a1845c532e06",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+      "source": "Cointelegraph",
+      "sourceUrl": "https://cointelegraph.com",
+      "publishedAt": "2027-01-01T11:43:13.000Z",
+      "tags": [
+        "security"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "a1f0d71d35e6",
+      "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+      "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T08:30:20.000Z",
+      "tags": [
+        "etf"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "12f78c29d482",
+      "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+      "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T02:10:39.000Z",
+      "tags": [
+        "stablecoin"
+      ],
+      "isMongolia": false
+    },
+    {
+      "id": "955f4cbe7213",
+      "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+      "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies",
+      "source": "CryptoSlate",
+      "sourceUrl": "https://cryptoslate.com",
+      "publishedAt": "2027-01-01T00:50:20.000Z",
+      "tags": [
+        "market"
+      ],
+      "isMongolia": false
+    },
+    {
       "id": "1d262796de0c",
       "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
       "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics",
